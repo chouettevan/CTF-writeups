@@ -37,3 +37,6 @@
    - [Pwn](htb_cyber_apocalypse_2026/pwn/README.md)
      - [Corroded Crown](htb_cyber_apocalypse_2026/pwn/corroded_crown.md)
      - [Heavy Is The Crown](htb_cyber_apocalypse_2026/pwn/heavy_crown.md)
+- [CyberSci 2026](cybersci2026/README.md)
+   - [Pwn](cybersci2026/pwn/README.md)
+     - [Jenotes](cybersci2026/pwn/jenotes.md)
